@@ -1,0 +1,16 @@
+{
+  "name": "claude-imageto3d",
+  "version": "0.1.0",
+  "description": "Turn one image, a 360 panorama, or front/back/left/right/top/bottom views into a 3D model (GLB + .blend) with Blender.",
+  "license": "Unlicense",
+  "keywords": [
+    "3d",
+    "blender",
+    "image",
+    "glb"
+  ],
+  "author": {
+    "name": "1029-ilol"
+  },
+  "repository": "https://github.com/1029-ilol/claude-imageto3d"
+}

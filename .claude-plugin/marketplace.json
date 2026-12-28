@@ -1,0 +1,16 @@
+{
+  "name": "claude-imageto3d",
+  "owner": {
+    "name": "1029-ilol"
+  },
+  "plugins": [
+    {
+      "name": "claude-imageto3d",
+      "source": "./",
+      "description": "Images to 3D models with Blender."
+    }
+  ],
+  "metadata": {
+    "description": "Images to 3D models with Blender."
+  }
+}
